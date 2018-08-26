@@ -1,1 +1,2 @@
-Welcome to the complexvariables wiki!
+In an effort to learn LaTeX, I've typed up my personal notes from a class called Complex Variables. To create these, I used [TeXstudio](https://www.texstudio.org/) with [TeX Live](https://www.tug.org/texlive/).
+1. Week 1: Introduction to Complex Numbers [[TeX]](https://github.com/nrgriffith/complexvariables/blob/master/week1/week1.tex) [[pdf]](https://github.com/nrgriffith/complexvariables/blob/master/week1/week1.pdf)
